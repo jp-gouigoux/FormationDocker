@@ -1,0 +1,10 @@
+version: '2'
+services:
+  fournisseur:
+    build: ./webapplication1
+    image: webapp1
+  client:
+    build: ./consoleapp2
+    image: consoleapp2
+    depends_on:
+      - fournisseur
